@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "scope": "Local macOS only; Linux sandboxed hosted gates remain pending",
+  "full_build": "pass",
+  "comparator": "pass",
+  "kernels": [
+    "Lean default",
+    "nanoda",
+    "con-ron"
+  ],
+  "authored_sorries": 0,
+  "custom_axioms": 0,
+  "solution_library_constants": 59,
+  "challenge_constants": 23,
+  "independent_reviews": {
+    "independent-final-source-review.md": {
+      "sha256": "da9d78718befdc3c09944d357ad6fd297deced7117943ff9415a6b893e8ce370",
+      "verified_reviewed_files": 12
+    },
+    "independent-final-mathematical-review.md": {
+      "sha256": "03af0dcb8bc9b73bb2573ca425081761bbe39dde1e5f6c0161d26b82bd171176",
+      "verified_reviewed_files": 7
+    }
+  },
+  "render": {
+    "status": "pass",
+    "scope": "Local macOS reproduction; no Linux sandbox or hosted workflow claim",
+    "policy_commit": "65f0154ed776cd26c224254aa57b379137f28b0d",
+    "verso_commit": "9f8096e40b31715b1d8d5997f15a0bd832f7e37d",
+    "challenge_sha256": "ffa1cfdfe62bc7d4a2ac2e7ad344cfb4adeb5d79a94a550b5d931e3ff0b0abfd",
+    "core_audit_source_sha256": "47ee22447f312db83e764e8eab015a0db49b7317d2fccb4314f52b6a6cad2e3d",
+    "core_audit_executable_sha256": "ad425e3ce14f17a3e9d190fb3b4953eee3d3bc3692b77343cfb0b01bec3b3151",
+    "trusted_audit_declarations": 8,
+    "html_files": {
+      "search/index.html": 31467,
+      "Challenge/index.html": 1186320
+    },
+    "per_html_limit_bytes": 8388608
+  },
+  "challenge_bytes": 7262,
+  "challenge_lines": 164,
+  "official_pipeline_commit": "65f0154ed776cd26c224254aa57b379137f28b0d",
+  "current_policy_commit": "96b034cc31a72a63d4f4041911dce337a85c9a04",
+  "no_intake_or_registration": true,
+  "verification_manifest_sha256": "964c9e91e17beb31a904d7d4d9e7c9e6100340efafbef7ec04872078941947ab"
+}

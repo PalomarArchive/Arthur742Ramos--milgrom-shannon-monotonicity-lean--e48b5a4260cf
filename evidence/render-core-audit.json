@@ -1,0 +1,34 @@
+[
+  {
+    "name": "MS1994.monotonicity_iff",
+    "declaration": "theorem MS1994.monotonicity_iff.{u, v} {X : Type u} {T : Type v} [Lattice X] [PartialOrder T] {f : X \u2192 T \u2192 Real} :\n  Iff (MS1994.MonotoneArgmax f) (And (\u2200 (t : T), MS1994.Quasisupermodular fun x => f x t) (MS1994.SingleCrossing f))"
+  },
+  {
+    "name": "MS1994.StrongSetLE",
+    "declaration": "def MS1994.StrongSetLE.{u} {X : Type u} [Lattice X] (A B : Set X) : Prop"
+  },
+  {
+    "name": "MS1994.argmax",
+    "declaration": "def MS1994.argmax.{u, v} {X : Type u} {T : Type v} (f : X \u2192 T \u2192 Real) (t : T) (S : Set X) : Set X"
+  },
+  {
+    "name": "MS1994.Quasisupermodular",
+    "declaration": "def MS1994.Quasisupermodular.{u} {X : Type u} [Lattice X] (g : X \u2192 Real) : Prop"
+  },
+  {
+    "name": "MS1994.WeakSingleCrossing",
+    "declaration": "def MS1994.WeakSingleCrossing.{u, v} {X : Type u} {T : Type v} [Lattice X] [PartialOrder T] (f : X \u2192 T \u2192 Real) : Prop"
+  },
+  {
+    "name": "MS1994.StrictComparisonSingleCrossing",
+    "declaration": "def MS1994.StrictComparisonSingleCrossing.{u, v} {X : Type u} {T : Type v} [Lattice X] [PartialOrder T] (f : X \u2192 T \u2192 Real) :\n  Prop"
+  },
+  {
+    "name": "MS1994.SingleCrossing",
+    "declaration": "def MS1994.SingleCrossing.{u, v} {X : Type u} {T : Type v} [Lattice X] [PartialOrder T] (f : X \u2192 T \u2192 Real) : Prop"
+  },
+  {
+    "name": "MS1994.MonotoneArgmax",
+    "declaration": "def MS1994.MonotoneArgmax.{u, v} {X : Type u} {T : Type v} [Lattice X] [PartialOrder T] (f : X \u2192 T \u2192 Real) : Prop"
+  }
+]

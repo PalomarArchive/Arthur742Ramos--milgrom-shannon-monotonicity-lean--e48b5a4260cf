@@ -1,0 +1,4 @@
+.lake/
+render-local/
+__pycache__/
+*.pyc

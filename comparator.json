@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MS1994.monotonicity_iff"
+  ],
+  "definition_names": [
+    "MS1994.StrongSetLE",
+    "MS1994.argmax",
+    "MS1994.Quasisupermodular",
+    "MS1994.WeakSingleCrossing",
+    "MS1994.StrictComparisonSingleCrossing",
+    "MS1994.SingleCrossing",
+    "MS1994.MonotoneArgmax"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

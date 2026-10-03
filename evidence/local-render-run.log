@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "scope": "Local macOS reproduction; no Linux sandbox or hosted workflow claim",
+  "policy_commit": "65f0154ed776cd26c224254aa57b379137f28b0d",
+  "verso_commit": "9f8096e40b31715b1d8d5997f15a0bd832f7e37d",
+  "challenge_sha256": "ffa1cfdfe62bc7d4a2ac2e7ad344cfb4adeb5d79a94a550b5d931e3ff0b0abfd",
+  "core_audit_source_sha256": "47ee22447f312db83e764e8eab015a0db49b7317d2fccb4314f52b6a6cad2e3d",
+  "core_audit_executable_sha256": "ad425e3ce14f17a3e9d190fb3b4953eee3d3bc3692b77343cfb0b01bec3b3151",
+  "trusted_audit_declarations": 8,
+  "html_files": {
+    "search/index.html": 31467,
+    "Challenge/index.html": 1186320
+  },
+  "per_html_limit_bytes": 8388608
+}

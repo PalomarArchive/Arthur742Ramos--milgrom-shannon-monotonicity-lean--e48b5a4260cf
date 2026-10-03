@@ -1,0 +1,79 @@
+version: "v0.4"
+project:
+  name: "Milgrom–Shannon's Monotonicity Theorem: the Full Characterization"
+  description: >-
+    Milgrom and Shannon (1994), Theorem 4, in both directions: for an arbitrary
+    lattice X, partially ordered parameter space T, and real-valued objective,
+    strong-set monotonicity of constrained maximizers over every pair of strongly
+    ordered feasible subsets is equivalent to quasisupermodularity of every
+    section and both weak and strict preference-preservation clauses of single
+    crossing. The theorem imposes no finiteness, completeness, topology,
+    continuity, compactness, nonemptiness, or optimizer existence assumptions.
+    Supporting results and counterexamples distinguish crossing clauses and
+    fixed-domain from varying-feasible-set monotonicity. Earlier Lean sufficiency
+    results in Econlib and nonmathlib4 are explicitly cited.
+  authors:
+    - "Arthur Freitas Ramos"
+    - "David Barros Hulak"
+    - "Ruy Jose Guerra Barretto de Queiroz"
+  responsible_maintainers:
+    - "Arthur Freitas Ramos"
+    - "David Barros Hulak"
+    - "Ruy Jose Guerra Barretto de Queiroz"
+  license: "BSD-3-Clause"
+classification:
+  arxiv: ["econ.TH", "math.OC"]
+  msc2020: ["91B02", "06B05", "03B35"]
+sources:
+  - title: "Monotone Comparative Statics"
+    authors: ["Paul Milgrom", "Chris Shannon"]
+    type: "paper"
+    year: 1994
+    doi: "10.2307/2951479"
+    url: "https://web.stanford.edu/~milgrom/publishedarticles/Monotone%20Comparative%20Statics.pdf"
+    relationship: "formalizes"
+    note: >-
+      Strong set order page 159; single crossing page 160; quasisupermodularity,
+      Theorem 4 and its proof page 162. Non-strict order binders for single crossing
+      are equivalent to the published strict-order formulation by equality cases.
+      StrictComparisonSingleCrossing denotes < implies <, not the paper's stronger
+      separately named strict single crossing property. No source-author
+      endorsement or human peer review is claimed.
+  - title: "Econlib fixed-domain monotone comparative statics"
+    authors: ["Econlib contributors"]
+    type: "other"
+    url: "https://github.com/danlyng/Econlib/blob/003655ccf010cdf44c4f67d6675167b54ce0e9df/Econlib/Optimization/ComparativeStatics/MonotoneSelection.lean"
+    relationship: "background"
+    note: "Earlier real-action/fixed-feasible-set sufficiency; WeakCardinalSingleCrossing includes both weak and strict preference preservation. Prior art, not a dependency or reused proof."
+  - title: "nonmathlib4 ordinal Topkis monotone comparative statics"
+    authors: ["nonmathlib4 contributors"]
+    type: "other"
+    url: "https://github.com/sparckix/nonmathlib4/blob/6eeea82bf78e630e0b442ece29963a17904ee011/Nonmathlib/Strategy/TopkisOrdinalMonotoneComparativeStatics.lean"
+    relationship: "background"
+    note: "Earlier complete-lattice, compact-continuous, fixed-domain sufficiency with optimizer existence. Prior art, not a dependency or reused proof."
+automation:
+  methods:
+    - method: "agent"
+      system: "OpenAI Codex"
+      role: "Independent Lean proof development, exact definitions, examples, package checks, and validation tooling."
+    - method: "agent"
+      system: "OpenAI Codex, separate reviewing agents"
+      role: "Independent mathematical and published-source review; hash-bound review evidence is saved separately."
+    - method: "other"
+      system: "Lean tactic automation"
+      role: "Kernel-checked order reasoning, simplification and arithmetic; no native_decide certificates."
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex independent mathematical reviewer", "OpenAI Codex independent source reviewer"]
+  notes: "Full characterization reviewed independently; exact reviewed hashes and actual build, axiom, Comparator, kernel, and rendering results are in evidence. No human peer review is claimed."
+  limitations: >-
+    This is a source-based formalization, not an original mathematical theorem
+    or a claim to the first formalization of monotone comparative statics.
+    Empty optimizer sets are allowed, so the main theorem does not assert
+    existence. No Palomar editorial approval, intake, or registration is claimed.
+    Local macOS replay does not establish Linux sandbox confinement. Challenge
+    has a complete compact Mathlib-only reference proof with genuine definitions.
+alignment:
+  statements:
+    - lean: "MS1994.monotonicity_iff"
+      description: "Strong-set monotonicity of argmax for all simultaneous ordered parameter and feasible-subset comparisons iff every section is quasisupermodular and both weak and strict comparison single crossing hold."

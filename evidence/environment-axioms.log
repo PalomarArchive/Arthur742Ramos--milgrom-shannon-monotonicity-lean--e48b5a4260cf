@@ -1,0 +1,110 @@
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnly_strict: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT Solution MS1994.monotonicity_iff: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnly_not_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnly: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity_not_weak: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.weakOnly_not_strict: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Corollaries MilgromShannon.monotone_unique_optimizer: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT Solution MS1994.SingleCrossing: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Corollaries MilgromShannon.argmax_sublattice: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT Solution MS1994.WeakSingleCrossing: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.weakOnly.eq_1: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnly.eq_1: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.argmax.eq_1: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond._proof_1: [propext]
+ENV-AUDIT MilgromShannon.Corollaries MilgromShannon.singleCrossing_iff_strict_orders: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity_not_quasisupermodular: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_not_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.StrictComparisonSingleCrossing: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.identity_argmax_empty: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Corollaries MilgromShannon.strongSetLE_singleton_iff: [propext]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnly_fixed_domain_failure: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Characterization MilgromShannon.strongSetLE_pair: [propext]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.weakOnly_not_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT Solution MS1994.argmax: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_feasible_set_failure: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity.eq_1: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT Solution MS1994.MonotoneArgmax: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT Solution MS1994.StrictComparisonSingleCrossing: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_singleCrossing: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT Solution MS1994.StrongSetLE: []
+ENV-AUDIT MilgromShannon.Corollaries MilgromShannon.fixed_sublattice_monotonicity: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.weakOnly_weak: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity_singleCrossing: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_weak_quasisupermodular: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.MonotoneArgmax: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Characterization MilgromShannon.quasisupermodular_of_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Corollaries MilgromShannon.quasisupermodular_of_linearOrder: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnly_not_weak: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond.eq_1: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_not_quasisupermodular: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.identity_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Characterization MilgromShannon.strongSetLE_complementarity: [propext]
+ENV-AUDIT MilgromShannon.Characterization MilgromShannon.monotonicity_iff: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.weakOnly: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.Quasisupermodular: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Characterization MilgromShannon.singleCrossing_of_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_global_argmax: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.WeakSingleCrossing: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.SingleCrossing: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity_not_monotoneArgmax: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity_strict: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.strictOnlyComplementarity: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Characterization MilgromShannon.monotoneArgmax_of_ordinal: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.argmax: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Definitions MilgromShannon.StrongSetLE: []
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.weakOnly_fixed_domain_failure: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT Solution MS1994.Quasisupermodular: [propext, Classical.choice, Quot.sound]
+ENV-AUDIT MilgromShannon.Examples MilgromShannon.Examples.diamond_fixed_domain_monotone: [propext,
+ Classical.choice,
+ Quot.sound]
+ENV-AUDIT PASS: 59 authored constants, including generated helpers

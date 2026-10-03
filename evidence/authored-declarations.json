@@ -1,0 +1,331 @@
+{
+  "declarations": [
+    {
+      "name": "MilgromShannon.monotoneArgmax_of_ordinal",
+      "kind": "theorem",
+      "source": "MilgromShannon/Characterization.lean",
+      "line": 12
+    },
+    {
+      "name": "MilgromShannon.strongSetLE_complementarity",
+      "kind": "theorem",
+      "source": "MilgromShannon/Characterization.lean",
+      "line": 28
+    },
+    {
+      "name": "MilgromShannon.quasisupermodular_of_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Characterization.lean",
+      "line": 36
+    },
+    {
+      "name": "MilgromShannon.strongSetLE_pair",
+      "kind": "theorem",
+      "source": "MilgromShannon/Characterization.lean",
+      "line": 66
+    },
+    {
+      "name": "MilgromShannon.singleCrossing_of_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Characterization.lean",
+      "line": 75
+    },
+    {
+      "name": "MilgromShannon.monotonicity_iff",
+      "kind": "theorem",
+      "source": "MilgromShannon/Characterization.lean",
+      "line": 105
+    },
+    {
+      "name": "MilgromShannon.singleCrossing_iff_strict_orders",
+      "kind": "theorem",
+      "source": "MilgromShannon/Corollaries.lean",
+      "line": 13
+    },
+    {
+      "name": "MilgromShannon.fixed_sublattice_monotonicity",
+      "kind": "theorem",
+      "source": "MilgromShannon/Corollaries.lean",
+      "line": 36
+    },
+    {
+      "name": "MilgromShannon.argmax_sublattice",
+      "kind": "theorem",
+      "source": "MilgromShannon/Corollaries.lean",
+      "line": 45
+    },
+    {
+      "name": "MilgromShannon.strongSetLE_singleton_iff",
+      "kind": "theorem",
+      "source": "MilgromShannon/Corollaries.lean",
+      "line": 59
+    },
+    {
+      "name": "MilgromShannon.monotone_unique_optimizer",
+      "kind": "theorem",
+      "source": "MilgromShannon/Corollaries.lean",
+      "line": 73
+    },
+    {
+      "name": "MilgromShannon.quasisupermodular_of_linearOrder",
+      "kind": "theorem",
+      "source": "MilgromShannon/Corollaries.lean",
+      "line": 81
+    },
+    {
+      "name": "MilgromShannon.StrongSetLE",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 20
+    },
+    {
+      "name": "MilgromShannon.argmax",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 24
+    },
+    {
+      "name": "MilgromShannon.Quasisupermodular",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 28
+    },
+    {
+      "name": "MilgromShannon.WeakSingleCrossing",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 33
+    },
+    {
+      "name": "MilgromShannon.StrictComparisonSingleCrossing",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 38
+    },
+    {
+      "name": "MilgromShannon.SingleCrossing",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 42
+    },
+    {
+      "name": "MilgromShannon.MonotoneArgmax",
+      "kind": "def",
+      "source": "MilgromShannon/Definitions.lean",
+      "line": 46
+    },
+    {
+      "name": "MilgromShannon.Examples.identity_argmax_empty",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 11
+    },
+    {
+      "name": "MilgromShannon.Examples.identity_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 23
+    },
+    {
+      "name": "MilgromShannon.Examples.weakOnly",
+      "kind": "def",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 31
+    },
+    {
+      "name": "MilgromShannon.Examples.weakOnly_weak",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 33
+    },
+    {
+      "name": "MilgromShannon.Examples.weakOnly_not_strict",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 38
+    },
+    {
+      "name": "MilgromShannon.Examples.weakOnly_not_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 45
+    },
+    {
+      "name": "MilgromShannon.Examples.weakOnly_fixed_domain_failure",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 50
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnly",
+      "kind": "def",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 65
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnly_strict",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 67
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnly_not_weak",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 72
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnly_not_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 78
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnly_fixed_domain_failure",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 83
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond",
+      "kind": "def",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 98
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_singleCrossing",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 101
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_weak_quasisupermodular",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 105
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_global_argmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 110
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_fixed_domain_monotone",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 137
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_not_quasisupermodular",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 146
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_not_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 153
+    },
+    {
+      "name": "MilgromShannon.Examples.diamond_feasible_set_failure",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 158
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnlyComplementarity",
+      "kind": "def",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 181
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnlyComplementarity_singleCrossing",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 184
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnlyComplementarity_strict",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 189
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnlyComplementarity_not_weak",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 197
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnlyComplementarity_not_quasisupermodular",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 204
+    },
+    {
+      "name": "MilgromShannon.Examples.strictOnlyComplementarity_not_monotoneArgmax",
+      "kind": "theorem",
+      "source": "MilgromShannon/Examples.lean",
+      "line": 209
+    },
+    {
+      "name": "MS1994.StrongSetLE",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 14
+    },
+    {
+      "name": "MS1994.argmax",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 18
+    },
+    {
+      "name": "MS1994.Quasisupermodular",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 22
+    },
+    {
+      "name": "MS1994.WeakSingleCrossing",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 27
+    },
+    {
+      "name": "MS1994.StrictComparisonSingleCrossing",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 32
+    },
+    {
+      "name": "MS1994.SingleCrossing",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 36
+    },
+    {
+      "name": "MS1994.MonotoneArgmax",
+      "kind": "def",
+      "source": "Solution.lean",
+      "line": 40
+    },
+    {
+      "name": "MS1994.monotonicity_iff",
+      "kind": "theorem",
+      "source": "Solution.lean",
+      "line": 46
+    }
+  ],
+  "sources_sha256": {
+    "Challenge.lean": "ffa1cfdfe62bc7d4a2ac2e7ad344cfb4adeb5d79a94a550b5d931e3ff0b0abfd",
+    "MilgromShannon/Characterization.lean": "cae7fcd60cd07908c9169251c021e5a0c2531ef725b6d56ebe2506eb7ef887d2",
+    "MilgromShannon/Corollaries.lean": "67f8a2dbcc72681ddc537095ff6c36fc7ee24a7c84b626959baef4f3f2b3e794",
+    "MilgromShannon/Definitions.lean": "fed403df0b6bd1c0c536329b65811123427fc19cc56674f0ab263a82b4c70b2e",
+    "MilgromShannon/Examples.lean": "1997a62cf2c4eca4924ce567da75d62ff44a9211ee94a3bffe4bc2a2290ce4f6",
+    "MilgromShannon.lean": "ce6ac41cecfe4b789d22f5a2d0f15834d2bb2e07a25c8cc687a0f1ebacd1fdf7",
+    "Solution.lean": "4ea303df7b01f5e95341aedf358f2d3b5135bc041677ad9b958803e6b36ba3d3"
+  }
+}

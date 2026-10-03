@@ -1,0 +1,21 @@
+Package passes: 53 explicit declarations; 59 Solution/library and 23 Challenge constants audited
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+Build completed successfully (3093 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, MS1994.monotonicity_iff, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, MS1994.StrongSetLE, MS1994.argmax, MS1994.Quasisupermodular, MS1994.WeakSingleCrossing, MS1994.StrictComparisonSingleCrossing, MS1994.SingleCrossing, MS1994.MonotoneArgmax] from Challenge
+Building Solution
+Build completed successfully (3098 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, MS1994.monotonicity_iff, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, MS1994.StrongSetLE, MS1994.argmax, MS1994.Quasisupermodular, MS1994.WeakSingleCrossing, MS1994.StrictComparisonSingleCrossing, MS1994.SingleCrossing, MS1994.MonotoneArgmax] from Solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 5688 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+Package passes: 53 explicit declarations; 59 Solution/library and 23 Challenge constants audited
+Proof/package/kernel checks complete; exact pinned rendering and hosted Linux checks remain separate gates.

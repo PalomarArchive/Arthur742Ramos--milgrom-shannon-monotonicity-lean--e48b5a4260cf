@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this formalization and the original Milgrom–Shannon paper."
+title: "Milgrom–Shannon's Monotonicity Theorem: the Full Characterization"
+type: software
+authors:
+  - family-names: "Ramos"
+    given-names: "Arthur Freitas"
+  - family-names: "Hulak"
+    given-names: "David Barros"
+  - family-names: "de Queiroz"
+    given-names: "Ruy Jose Guerra Barretto"
+license: BSD-3-Clause
+version: 0.1.0
+date-released: 2026-10-03
+repository-code: "https://github.com/Arthur742Ramos/milgrom-shannon-monotonicity-lean"

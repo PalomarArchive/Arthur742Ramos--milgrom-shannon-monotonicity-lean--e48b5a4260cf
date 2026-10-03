@@ -1,0 +1,50 @@
+{
+  "source_files_sha256": {
+    ".github/workflows/render.yml": "68afaf853995266d6cb4ec8c0c84d82451d1c6a462ee9121ee2420d68bb76540",
+    ".github/workflows/verify.yml": "829921749f1e08d81ea320a80badc6042cbcc377b467d526c9c33a75984df9e7",
+    "Audit.lean": "50ebde70f9601f240f1ec402706f7d2174c9740856de6be146814867243489b9",
+    "CITATION.cff": "1918831f95ec21e5714332ccf03702a861ec89dc005f2f4ebf7a794ffdee0395",
+    "Challenge.lean": "ffa1cfdfe62bc7d4a2ac2e7ad344cfb4adeb5d79a94a550b5d931e3ff0b0abfd",
+    "ContractAudit.lean": "2471326c5b9fc5db4dc3565311d3fea968a6bfc38876514ee5e8169f30f3bb49",
+    "LICENSE": "8754121d4e5d0451a42b5635459f34b89ac3f12c42bd44262268c95fec1e15eb",
+    "MilgromShannon/Characterization.lean": "cae7fcd60cd07908c9169251c021e5a0c2531ef725b6d56ebe2506eb7ef887d2",
+    "MilgromShannon/Corollaries.lean": "67f8a2dbcc72681ddc537095ff6c36fc7ee24a7c84b626959baef4f3f2b3e794",
+    "MilgromShannon/Definitions.lean": "fed403df0b6bd1c0c536329b65811123427fc19cc56674f0ab263a82b4c70b2e",
+    "MilgromShannon/Examples.lean": "1997a62cf2c4eca4924ce567da75d62ff44a9211ee94a3bffe4bc2a2290ce4f6",
+    "MilgromShannon.lean": "ce6ac41cecfe4b789d22f5a2d0f15834d2bb2e07a25c8cc687a0f1ebacd1fdf7",
+    "README.md": "4a3eef4bae1764c4a0d79ad47b917dbf2f0474c2e62595025d8471a974b0c776",
+    "Solution.lean": "4ea303df7b01f5e95341aedf358f2d3b5135bc041677ad9b958803e6b36ba3d3",
+    "comparator.json": "a05bd4939d3cc9766bd8bf21eb429f39a85b1ffbaab41e216a637ab0f86c4b1b",
+    "formalization.yaml": "7aa7e74cb11ad7606b857dfe868f50878e1e16eabf45da619b80764c2dab9c14",
+    "lake-manifest.json": "2f339415dad525a3b72eb9c1ebde456c3687698558e39eb17098e82b4b9c482c",
+    "lakefile.toml": "a64a6d020c803417b19c7e83b1fbead1229fd3f18c8e79692b40ef663a180510",
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "scripts/ChallengeEnvironmentAudit.lean": "e2e4dc822311a285cba2824f18882d404dc091b7e29da798f4d1e42f7d0579f8",
+    "scripts/EnvironmentAudit.lean": "e902ca32406c7ceb293374621293fd74208e8671d4699500f3a3ac4c163dd855",
+    "scripts/authored_declarations.py": "6b07c8fd92b6ca6ac9ac71323e574f2d3fd95903831ea09a43bcb7325bc41522",
+    "scripts/check_package.py": "16c9261639c5ee2b281a114f0e22b7c4cf3fdaa69960c40142975a56543ead00",
+    "scripts/make_challenge.py": "600a95660800e9f3d642afaf73a6ddc7fb772a3f88c5b8747af439ee38d8b4cd",
+    "scripts/prepare_preflight.py": "89570ea6a2367f09ccd2b7ba640763c3c28619195f88ef79c451e3571dcf58aa",
+    "scripts/render_local.py": "5631a2b72a058a9a021c5b7137f8881b5f9b9a9771b4c41d474c41e3ab926043",
+    "scripts/verification_config.py": "9c7af9d304d552ea485e6823451bc1675e3a4f31214a8a86a9e6d160d55bce5a",
+    "scripts/verify.sh": "97e145fe8af13b45d346c2b1561196e115e6c6694faf056b1d074acbb745e11a",
+    "scripts/verify_metadata.py": "07d0f2b26cca5b2b5fa8a8c7dde52d0a453f7907439516ccf2e37b686fdf0cf9"
+  },
+  "authored_declaration_count": 53,
+  "solution_environment_constants": 59,
+  "challenge_environment_constants": 23,
+  "selected_theorems": [
+    "MS1994.monotonicity_iff"
+  ],
+  "selected_definitions": [
+    "MS1994.StrongSetLE",
+    "MS1994.argmax",
+    "MS1994.Quasisupermodular",
+    "MS1994.WeakSingleCrossing",
+    "MS1994.StrictComparisonSingleCrossing",
+    "MS1994.SingleCrossing",
+    "MS1994.MonotoneArgmax"
+  ],
+  "lean": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+}

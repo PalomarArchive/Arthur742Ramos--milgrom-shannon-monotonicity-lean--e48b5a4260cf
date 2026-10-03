@@ -1,0 +1,9 @@
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+Build completed successfully (3093 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, MS1994.monotonicity_iff, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, MS1994.StrongSetLE, MS1994.argmax, MS1994.Quasisupermodular, MS1994.WeakSingleCrossing, MS1994.StrictComparisonSingleCrossing, MS1994.SingleCrossing, MS1994.MonotoneArgmax] from Challenge
+Building Solution
+Build completed successfully (3098 jobs).
+error: Challenge and solution theorem statement do not match: 'MS1994.monotonicity_iff'
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, MS1994.monotonicity_iff, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, MS1994.StrongSetLE, MS1994.argmax, MS1994.Quasisupermodular, MS1994.WeakSingleCrossing, MS1994.StrictComparisonSingleCrossing, MS1994.SingleCrossing, MS1994.MonotoneArgmax] from Solution

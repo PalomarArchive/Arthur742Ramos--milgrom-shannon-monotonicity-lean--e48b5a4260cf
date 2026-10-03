@@ -1,0 +1,73 @@
+@MS1994.monotonicity_iff : ∀ {X : Type u_1} {T : Type u_2} [inst : Lattice X] [inst_1 : PartialOrder T]
+  {f : X → T → Real},
+  Iff (@MS1994.MonotoneArgmax X T inst inst_1 f)
+    (And (∀ (t : T), @MS1994.Quasisupermodular X inst fun x => f x t) (@MS1994.SingleCrossing X T inst inst_1 f))
+theorem MS1994.monotonicity_iff.{u, v} : ∀ {X : Type u} {T : Type v} [inst : Lattice X] [inst_1 : PartialOrder T]
+  {f : X → T → Real},
+  Iff (@MS1994.MonotoneArgmax X T inst inst_1 f)
+    (And (∀ (t : T), @MS1994.Quasisupermodular X inst fun x => f x t) (@MS1994.SingleCrossing X T inst inst_1 f)) :=
+<not imported>
+@MS1994.StrongSetLE : {X : Type u_1} → [Lattice X] → Set X → Set X → Prop
+@[expose] def MS1994.StrongSetLE.{u} : {X : Type u} → [Lattice X] → Set X → Set X → Prop :=
+fun {X} [inst : Lattice X] A B =>
+  ∀ ⦃x y : X⦄,
+    @Membership.mem X (Set X) (@Set.instMembership X) A x →
+      @Membership.mem X (Set X) (@Set.instMembership X) B y →
+        And
+          (@Membership.mem X (Set X) (@Set.instMembership X) A
+            (@min X (@SemilatticeInf.toMin X (@Lattice.toSemilatticeInf X inst)) x y))
+          (@Membership.mem X (Set X) (@Set.instMembership X) B
+            (@max X (@SemilatticeSup.toMax X (@Lattice.toSemilatticeSup X inst)) x y))
+@MS1994.argmax : {X : Type u_1} → {T : Type u_2} → (X → T → Real) → T → Set X → Set X
+@[expose] def MS1994.argmax.{u, v} : {X : Type u} → {T : Type v} → (X → T → Real) → T → Set X → Set X :=
+fun {X} {T} f t S =>
+  @Set.ofPred X fun x =>
+    And (@Membership.mem X (Set X) (@Set.instMembership X) S x)
+      (∀ (z : X), @Membership.mem X (Set X) (@Set.instMembership X) S z → @LE.le Real Real.instLE (f z t) (f x t))
+@MS1994.Quasisupermodular : {X : Type u_1} → [Lattice X] → (X → Real) → Prop
+@[expose] def MS1994.Quasisupermodular.{u} : {X : Type u} → [Lattice X] → (X → Real) → Prop :=
+fun {X} [inst : Lattice X] g =>
+  And
+    (∀ (x y : X),
+      @LE.le Real Real.instLE (g (@min X (@SemilatticeInf.toMin X (@Lattice.toSemilatticeInf X inst)) x y)) (g x) →
+        @LE.le Real Real.instLE (g y) (g (@max X (@SemilatticeSup.toMax X (@Lattice.toSemilatticeSup X inst)) x y)))
+    (∀ (x y : X),
+      @LT.lt Real Real.instLT (g (@min X (@SemilatticeInf.toMin X (@Lattice.toSemilatticeInf X inst)) x y)) (g x) →
+        @LT.lt Real Real.instLT (g y) (g (@max X (@SemilatticeSup.toMax X (@Lattice.toSemilatticeSup X inst)) x y)))
+@MS1994.WeakSingleCrossing : {X : Type u_1} → {T : Type u_2} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop
+@[expose] def MS1994.WeakSingleCrossing.{u, v} : {X : Type u} →
+  {T : Type v} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop :=
+fun {X} {T} [inst : Lattice X] [inst_1 : PartialOrder T] f =>
+  ∀ ⦃x y : X⦄ ⦃t t' : T⦄,
+    @LE.le X
+        (@Preorder.toLE X
+          (@PartialOrder.toPreorder X (@SemilatticeInf.toPartialOrder X (@Lattice.toSemilatticeInf X inst))))
+        x y →
+      @LE.le T (@Preorder.toLE T (@PartialOrder.toPreorder T inst_1)) t t' →
+        @LE.le Real Real.instLE (f x t) (f y t) → @LE.le Real Real.instLE (f x t') (f y t')
+@MS1994.StrictComparisonSingleCrossing : {X : Type u_1} →
+  {T : Type u_2} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop
+@[expose] def MS1994.StrictComparisonSingleCrossing.{u, v} : {X : Type u} →
+  {T : Type v} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop :=
+fun {X} {T} [inst : Lattice X] [inst_1 : PartialOrder T] f =>
+  ∀ ⦃x y : X⦄ ⦃t t' : T⦄,
+    @LE.le X
+        (@Preorder.toLE X
+          (@PartialOrder.toPreorder X (@SemilatticeInf.toPartialOrder X (@Lattice.toSemilatticeInf X inst))))
+        x y →
+      @LE.le T (@Preorder.toLE T (@PartialOrder.toPreorder T inst_1)) t t' →
+        @LT.lt Real Real.instLT (f x t) (f y t) → @LT.lt Real Real.instLT (f x t') (f y t')
+@MS1994.SingleCrossing : {X : Type u_1} → {T : Type u_2} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop
+@[expose] def MS1994.SingleCrossing.{u, v} : {X : Type u} →
+  {T : Type v} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop :=
+fun {X} {T} [inst : Lattice X] [inst_1 : PartialOrder T] f =>
+  And (@MS1994.WeakSingleCrossing X T inst inst_1 f) (@MS1994.StrictComparisonSingleCrossing X T inst inst_1 f)
+@MS1994.MonotoneArgmax : {X : Type u_1} → {T : Type u_2} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop
+@[expose] def MS1994.MonotoneArgmax.{u, v} : {X : Type u} →
+  {T : Type v} → [Lattice X] → [PartialOrder T] → (X → T → Real) → Prop :=
+fun {X} {T} [inst : Lattice X] [inst_1 : PartialOrder T] f =>
+  ∀ ⦃t t' : T⦄,
+    @LE.le T (@Preorder.toLE T (@PartialOrder.toPreorder T inst_1)) t t' →
+      ∀ (S S' : Set X),
+        @MS1994.StrongSetLE X inst S S' →
+          @MS1994.StrongSetLE X inst (@MS1994.argmax X T f t S) (@MS1994.argmax X T f t' S')
