@@ -1,0 +1,41 @@
+verify	Record exact hosted evidence	﻿2026-10-03T03:58:54.9583746Z ##[group]Run python3 - <<'PY'
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9583973Z ^[[36;1mpython3 - <<'PY'^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9584126Z ^[[36;1mimport hashlib, json, os, subprocess^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9584297Z ^[[36;1mfrom pathlib import Path^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9584520Z ^[[36;1msaved = json.loads(Path('evidence/verification-manifest.json').read_text())^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9584772Z ^[[36;1mcommitted = json.loads(subprocess.run(^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9584983Z ^[[36;1m    ['git', 'show', 'HEAD:evidence/verification-manifest.json'],^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9585215Z ^[[36;1m    check=True, capture_output=True, text=True).stdout)^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9585488Z ^[[36;1massert saved == committed, 'Verification manifest drift from exact committed source'^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9585772Z ^[[36;1mfor name, expected in saved['source_files_sha256'].items():^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9586042Z ^[[36;1m    assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == expected, name^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9586312Z ^[[36;1mlog = Path('evidence/final-comparator.log').read_text()^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9586540Z ^[[36;1massert 'Your solution is okay!' in log^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9586714Z ^[[36;1massert 'Sandbox disabled' not in log^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9586870Z ^[[36;1mresult = {^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9587006Z ^[[36;1m    'commit': os.environ['GITHUB_SHA'],^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9587184Z ^[[36;1m    'run_id': os.environ['GITHUB_RUN_ID'],^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9587360Z ^[[36;1m    'sandbox': 'Linux bubblewrap',^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9587547Z ^[[36;1m    'kernels': ['Lean default', 'nanoda', 'con-ron'],^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9587754Z ^[[36;1m    'source_files_sha256': saved['source_files_sha256'],^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9587991Z ^[[36;1m    'scope': 'Proof and package verification; no Palomar submission',^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9588188Z ^[[36;1m}^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9588382Z ^[[36;1mPath('evidence/hosted-run.json').write_text(json.dumps(result, indent=2) + '\n')^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9588609Z ^[[36;1mPY^[[0m
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9642614Z shell: /usr/bin/bash -e {0}
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9642777Z env:
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9642888Z   LEAN_NUM_THREADS: 2
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9643014Z   MATHLIB_NO_CACHE_ON_UPDATE: 1
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9643341Z   PALOMAR_SUBMISSION_DIR: /home/runner/work/milgrom-shannon-monotonicity-lean/milgrom-shannon-monotonicity-lean/palomar-validator
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9643705Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.10/x64
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9643943Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.10/x64/lib/pkgconfig
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9644176Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.10/x64
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9644388Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.10/x64
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9644597Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.10/x64
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9644808Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.10/x64/lib
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9645022Z   COMPARATOR_BWRAP: /home/runner/work/_temp/bwrap-bin/bwrap
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9645198Z ##[endgroup]
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9908590Z Traceback (most recent call last):
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9912189Z   File "<stdin>", line 7, in <module>
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9912441Z AssertionError: Verification manifest drift from exact committed source
+verify	Record exact hosted evidence	2026-10-03T03:58:54.9949417Z ##[error]Process completed with exit code 1.

@@ -1,0 +1,13 @@
+{
+  "original_source_commit": "57ee08e5cdbe47224aa22f357d06765bf5d23fdd",
+  "hosted_proof_run": 37094860988,
+  "failed_step": "Record exact hosted evidence",
+  "cause": "Only lake-manifest.json byte formatting changed under lake update; semantic JSON and all dependency revisions unchanged",
+  "old_manifest_sha256": "2f339415dad525a3b72eb9c1ebde456c3687698558e39eb17098e82b4b9c482c",
+  "canonical_manifest_sha256": "9761f4b3731708150ca70c276ded53d7ca6d4283ca505f1b16f2f5b5b94cb675",
+  "repair": "Use the exact canonical serialization whose hash matches the hosted regenerated manifest; keep final drift check intact",
+  "hosted_build_comparator_and_three_kernels": "passed before final snapshot assertion",
+  "mathematical_sources_changed": false,
+  "checks_weakened": false,
+  "new_exact_sha_replay_required": true
+}

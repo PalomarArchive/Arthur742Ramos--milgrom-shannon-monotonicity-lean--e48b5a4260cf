@@ -1,4 +1,4 @@
-⚠ [112/185] Replayed Verso.Parser
+⚠ [121/199] Replayed Verso.Parser
 warning: src/verso/Verso/Parser.lean:243:42: Tactic `constructor` applied constructor `List.Mem.head`, but `List.Mem.tail` also matches the goal.
 
 Hint: Use `constructor!` to apply the first matching constructor without this warning:

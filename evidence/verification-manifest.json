@@ -16,7 +16,7 @@
     "Solution.lean": "4ea303df7b01f5e95341aedf358f2d3b5135bc041677ad9b958803e6b36ba3d3",
     "comparator.json": "a05bd4939d3cc9766bd8bf21eb429f39a85b1ffbaab41e216a637ab0f86c4b1b",
     "formalization.yaml": "7aa7e74cb11ad7606b857dfe868f50878e1e16eabf45da619b80764c2dab9c14",
-    "lake-manifest.json": "2f339415dad525a3b72eb9c1ebde456c3687698558e39eb17098e82b4b9c482c",
+    "lake-manifest.json": "9761f4b3731708150ca70c276ded53d7ca6d4283ca505f1b16f2f5b5b94cb675",
     "lakefile.toml": "a64a6d020c803417b19c7e83b1fbead1229fd3f18c8e79692b40ef663a180510",
     "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
     "scripts/ChallengeEnvironmentAudit.lean": "e2e4dc822311a285cba2824f18882d404dc091b7e29da798f4d1e42f7d0579f8",
